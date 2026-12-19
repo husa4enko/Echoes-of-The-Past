@@ -1,0 +1,9 @@
+﻿bin/
+obj/
+.idea/
+.vscode/
+.config/
+run-log.txt
+*.user
+*.suo
+*.log
